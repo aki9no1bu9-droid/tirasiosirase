@@ -1,8 +1,9 @@
 name: weekly-line-notify
 on:
   schedule:
-    - cron: "0 11 * * 2,3"   # 日本時間 火・水 20:00（UTC 11:00）
-  workflow_dispatch:          # 手動実行ボタン（テスト用）
+    - cron: "0 11 * * 2,3"   # 火・水 20:00
+    - cron: "0 23 * * 2,3"   # 水・木 08:00
+  workflow_dispatch:
 jobs:
   notify:
     runs-on: ubuntu-latest
